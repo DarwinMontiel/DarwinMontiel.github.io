@@ -34,8 +34,8 @@ GitHub Pages publica automáticamente la rama `main`.
 [vigia-ocr](https://github.com/DarwinMontiel/vigia-ocr) ·
 [radar-cartera](https://github.com/DarwinMontiel/radar-cartera) ·
 [faro-cobranza](https://github.com/DarwinMontiel/faro-cobranza) ·
-[puente-llm](https://github.com/DarwinMontiel/puente-llm) ·
-[robot-pedidos-robocorp](https://github.com/DarwinMontiel/robot-pedidos-robocorp) ·
+[relevo-llm](https://github.com/DarwinMontiel/relevo-llm) ·
+[taller-de-robots](https://github.com/DarwinMontiel/taller-de-robots) ·
 [tu-amigo-viajero](https://github.com/DarwinMontiel/tu-amigo-viajero)
 
 Código bajo licencia [MIT](LICENSE). El contenido (textos, foto) es de Darwin Montiel Mora.
